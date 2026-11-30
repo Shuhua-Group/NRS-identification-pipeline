@@ -1,0 +1,3 @@
+# Default for direct Part2 invocations. Activate the tool environment before running.
+IniEnv = :;
+ReferenceBlastDB = /data/ref/GRCh38/blast/ref

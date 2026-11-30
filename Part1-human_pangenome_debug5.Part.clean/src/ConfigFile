@@ -1,0 +1,4 @@
+# Default GRCh38 profile for direct Part1 invocations.
+%include ../../configs/GRCh38/part1.conf
+# Preserve the historical default of starting at decontamination.
+Steps = 1
